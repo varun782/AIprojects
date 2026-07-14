@@ -72,21 +72,8 @@ Analyze how trader performance varies with market sentiment (Fear, Greed, Neutra
 
 ---
 
-## 📧 Submission Info
 
-This project is submitted as part of the application for:
 
-**Role:** Junior Data Scientist – Trader Behavior Insights  
-**Company:** Bajarangs / PrimeTrade.ai
-
----
-
-## 🧠 Author
-
-**Nishad Gharote**  
-[LinkedIn](https://www.linkedin.com/in/nishadgharote) | [GitHub](https://github.com/NishadGharote)
-
----
 
 ## 🛠 Tech Stack
 
